@@ -124,3 +124,8 @@ flutter_codebase/android/app.*.map.json
 flutter_codebase/android/app/src/debug
 flutter_codebase/android/app/src/profile
 flutter_codebase/android/app/src/release
+
+# Safe Share
+/safe-share-data/
+safe-share/android/.gradle/
+safe-share/android/.idea/
