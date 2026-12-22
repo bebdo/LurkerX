@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Safe Share Dashboard</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; background: #10131a; color: #eef2ff; }
+    main { max-width: 1100px; margin: auto; padding: 24px; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    select { background: #1b2230; color: white; border: 1px solid #364153; padding: 10px; border-radius: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
+    .card { background: #171c27; border: 1px solid #2b3444; border-radius: 14px; padding: 16px; }
+    ul { list-style: none; padding: 0; }
+    li { border-bottom: 1px solid #293244; padding: 10px 0; }
+    small { display: block; color: #98a4b8; margin-top: 4px; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>Safe Share</h1>
+    <form><select name="device" onchange="this.form.submit()">{{DEVICE_OPTIONS}}</select></form>
+  </div>
+  <div class="grid">
+    <section class="card"><h2>Location</h2><p>{{LOCATION}}</p></section>
+    <section class="card"><h2>Device status</h2><p>{{STATUS}}</p></section>
+  </div>
+  <div class="grid">
+    <section class="card"><h2>Notifications</h2><ul>{{NOTIFICATIONS}}</ul></section>
+    <section class="card"><h2>Calls</h2><ul>{{CALLS}}</ul></section>
+  </div>
+  <section class="card" style="margin-top:16px"><h2>Files</h2><ul>{{FILES}}</ul></section>
+</main>
+</body>
+</html>
